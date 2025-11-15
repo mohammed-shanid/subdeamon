@@ -1,0 +1,82 @@
+# Common subdomains
+www
+mail
+ftp
+localhost
+webmail
+smtp
+pop
+ns1
+ns2
+cpanel
+whm
+autodiscover
+autoconfig
+m
+mobile
+api
+dev
+stage
+staging
+test
+admin
+administrator
+
+# Cloud providers
+aws
+azure
+gcp
+cloud
+s3
+storage
+
+# Services
+cdn
+static
+assets
+img
+images
+media
+video
+videos
+blog
+shop
+store
+forum
+portal
+
+# Environments
+prod
+production
+qa
+uat
+demo
+beta
+alpha
+
+# Regional
+us
+eu
+asia
+uk
+de
+fr
+jp
+cn
+
+# Numbers (add more as needed)
+1
+2
+3
+10
+100
+
+# Applications
+jenkins
+gitlab
+jira
+confluence
+vpn
+remote
+citrix
+EOF

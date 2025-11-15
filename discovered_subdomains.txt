@@ -1,0 +1,7 @@
+api.target.com
+autodiscover.target.com
+img.target.com
+jira.target.com
+m.target.com
+www.target.com
+cd
